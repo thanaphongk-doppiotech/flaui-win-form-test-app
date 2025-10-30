@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.13.0 on win32)" generated="2025-10-31T01:59:03.370336" rpa="false" schemaversion="5">
+<suite id="s1" name="Assignment 2" source="C:\GG\robot\robot_desktop\Workshop\flaui-win-form-test-app\WinAppAssignment\testcases\Assignment_2.robot">
+<test id="s1-t1" name="Assignment_2" line="8">
+<kw name="Add Image Path" owner="SikuliLibrary" type="SETUP">
+<arg>C:\\GG\\robot\\robot_desktop\\Workshop\\flaui-win-form-test-app\\WinAppAssignment\\testcases/../resources/sikuli/images</arg>
+<doc>Add image path</doc>
+<status status="PASS" start="2025-10-31T01:59:07.053121" elapsed="0.010429"/>
+</kw>
+<kw name="Open windows application from path" owner="common">
+<kw name="Launch Application" owner="FlaUILibrary">
+<msg time="2025-10-31T01:59:07.115437" level="INFO">${pid} = 34568</msg>
+<var>${pid}</var>
+<arg>${path}</arg>
+<doc>Launches an application.</doc>
+<status status="PASS" start="2025-10-31T01:59:07.064720" elapsed="0.050765"/>
+</kw>
+<kw name="Wait For Application Handle By Pid" owner="FlaUILibrary">
+<arg>${pid}</arg>
+<doc>Wait for application handle until timeout is reached.</doc>
+<status status="PASS" start="2025-10-31T01:59:07.115657" elapsed="0.461315"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-10-31T01:59:07.577969" level="INFO">${pid} = 34568</msg>
+<arg>${pid}</arg>
+<arg>${pid}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-10-31T01:59:07.577576" elapsed="0.000448"/>
+</kw>
+<arg>${APP_PATH}</arg>
+<status status="PASS" start="2025-10-31T01:59:07.064357" elapsed="0.513755"/>
+</kw>
+<kw name="Input text by replace all when ready" owner="common_sikuli">
+<kw name="Wait Until Screen Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:08.069174" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850748057.png'/&gt;</msg>
+<arg>${image}</arg>
+<arg>${time_out}</arg>
+<doc>Wait until screen contain
+ Wait until image shown in screen</doc>
+<status status="PASS" start="2025-10-31T01:59:07.579989" elapsed="0.489247"/>
+</kw>
+<kw name="Click" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:09.007060" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850748256.png'/&gt;
+[log] CLICK on L[336,328]@S(0) (574 msec)</msg>
+<arg>${image}</arg>
+<doc>Click</doc>
+<status status="PASS" start="2025-10-31T01:59:08.069425" elapsed="0.937710"/>
+</kw>
+<kw name="Type With Modifiers" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:09.256679" level="INFO">Input Text:
+CTRL+A
+[log] ( Ctrl )  TYPE "A"</msg>
+<arg>A</arg>
+<arg>CTRL</arg>
+<doc>Type with modifiers</doc>
+<status status="PASS" start="2025-10-31T01:59:09.007379" elapsed="0.249423"/>
+</kw>
+<kw name="Type With Modifiers" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:11.211579" level="INFO">Input Text:
+Thanaphong Khaownual
+[log]  TYPE "Thanaphong Khaownual"</msg>
+<arg>${text}</arg>
+<doc>Type with modifiers</doc>
+<status status="PASS" start="2025-10-31T01:59:09.257106" elapsed="1.954629"/>
+</kw>
+<arg>${simple.tb_test_img}</arg>
+<arg>${user.name}</arg>
+<status status="PASS" start="2025-10-31T01:59:07.578979" elapsed="3.632969"/>
+</kw>
+<kw name="Click element when ready" owner="common_sikuli">
+<kw name="Wait Until Screen Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:11.413352" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850751405.png'/&gt;</msg>
+<arg>${image}</arg>
+<arg>${time_out}</arg>
+<doc>Wait until screen contain
+ Wait until image shown in screen</doc>
+<status status="PASS" start="2025-10-31T01:59:11.215359" elapsed="0.198090"/>
+</kw>
+<kw name="Click" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:12.153672" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850751589.png'/&gt;
+[log] CLICK on L[538,327]@S(0) (560 msec)</msg>
+<msg time="2025-10-31T01:59:12.153880" level="INFO">${coordinate} = [420, 314, 126, 26]</msg>
+<var>${coordinate}</var>
+<arg>${image}</arg>
+<arg>${x}</arg>
+<arg>${y}</arg>
+<doc>Click</doc>
+<status status="PASS" start="2025-10-31T01:59:11.413753" elapsed="0.740239"/>
+</kw>
+<return>
+<value>${coordinate}</value>
+<status status="PASS" start="2025-10-31T01:59:12.154187" elapsed="0.000135"/>
+</return>
+<msg time="2025-10-31T01:59:12.154713" level="INFO">${dropdown_coordinate} = [420, 314, 126, 26]</msg>
+<var>${dropdown_coordinate}</var>
+<arg>${simple.cbb_test_img}</arg>
+<arg>x=55</arg>
+<status status="PASS" start="2025-10-31T01:59:11.214537" elapsed="0.940238"/>
+</kw>
+<kw name="Click element when ready" owner="common_sikuli">
+<kw name="Wait Until Screen Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:12.359473" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850752355.png'/&gt;</msg>
+<arg>${image}</arg>
+<arg>${time_out}</arg>
+<doc>Wait until screen contain
+ Wait until image shown in screen</doc>
+<status status="PASS" start="2025-10-31T01:59:12.155978" elapsed="0.203559"/>
+</kw>
+<kw name="Click" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:13.133588" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850752572.png'/&gt;
+[log] CLICK on L[482,349]@S(0) (560 msec)</msg>
+<msg time="2025-10-31T01:59:13.133693" level="INFO">${coordinate} = [420, 315, 125, 67]</msg>
+<var>${coordinate}</var>
+<arg>${image}</arg>
+<arg>${x}</arg>
+<arg>${y}</arg>
+<doc>Click</doc>
+<status status="PASS" start="2025-10-31T01:59:12.359763" elapsed="0.773951"/>
+</kw>
+<return>
+<value>${coordinate}</value>
+<status status="PASS" start="2025-10-31T01:59:13.133793" elapsed="0.000052"/>
+</return>
+<arg>${simple.cbb_test_expanded_img}</arg>
+<arg>y=1</arg>
+<status status="PASS" start="2025-10-31T01:59:12.155607" elapsed="0.978345"/>
+</kw>
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:13.243949" level="INFO">[log]  TYPE "#TAB."</msg>
+<arg>TAB</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.134670" elapsed="0.109399"/>
+</kw>
+<kw name="Region index value adjustment" owner="common_sikuli">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2025-10-31T01:59:13.245095" level="INFO">${adjusted_region} = []</msg>
+<var>${adjusted_region}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.244983" elapsed="0.000133"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:13.246605" level="INFO">${new} = 423</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.245472" elapsed="0.001159"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.246803" elapsed="0.000112"/>
+</kw>
+<var name="${num}">0</var>
+<status status="PASS" start="2025-10-31T01:59:13.245367" elapsed="0.001585"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:13.247889" level="INFO">${new} = 321</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.247131" elapsed="0.000782"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.248014" elapsed="0.000111"/>
+</kw>
+<var name="${num}">1</var>
+<status status="PASS" start="2025-10-31T01:59:13.247050" elapsed="0.001114"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:13.249036" level="INFO">${new} = 60</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.248316" elapsed="0.000740"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.249320" elapsed="0.000111"/>
+</kw>
+<var name="${num}">2</var>
+<status status="PASS" start="2025-10-31T01:59:13.248244" elapsed="0.001230"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:13.250461" level="INFO">${new} = 15</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.249619" elapsed="0.000866"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.250586" elapsed="0.000103"/>
+</kw>
+<var name="${num}">3</var>
+<status status="PASS" start="2025-10-31T01:59:13.249550" elapsed="0.001177"/>
+</iter>
+<var>${num}</var>
+<value>0</value>
+<value>4</value>
+<status status="PASS" start="2025-10-31T01:59:13.245179" elapsed="0.005589"/>
+</for>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${adjusted_region}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:59:13.250870" elapsed="0.000332"/>
+</kw>
+<return>
+<value>${adjusted_region}</value>
+<status status="PASS" start="2025-10-31T01:59:13.251273" elapsed="0.000037"/>
+</return>
+<msg time="2025-10-31T01:59:13.251417" level="INFO">${text_region} = [423, 321, 60, 15]</msg>
+<var>${text_region}</var>
+<arg>${dropdown_coordinate}</arg>
+<arg>${simple.cbb_test_adj_region}</arg>
+<status status="PASS" start="2025-10-31T01:59:13.244632" elapsed="0.006804"/>
+</kw>
+<kw name="Read Text From Region" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:13.464355" level="INFO">reg variable: [423, 321, 60, 15]</msg>
+<msg time="2025-10-31T01:59:13.464505" level="INFO">${selected_text} = Item 1</msg>
+<var>${selected_text}</var>
+<arg>${text_region}</arg>
+<doc>Read text from region</doc>
+<status status="PASS" start="2025-10-31T01:59:13.251852" elapsed="0.212710"/>
+</kw>
+<kw name="Highlight Region" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:16.906556" level="INFO">[log] highlight R[423,321 60x15]@S(0) for 3.0 secs</msg>
+<msg time="2025-10-31T01:59:16.906568" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850756904.png'/&gt;</msg>
+<arg>${text_region}</arg>
+<arg>3</arg>
+<doc>Highlight region</doc>
+<status status="PASS" start="2025-10-31T01:59:13.465301" elapsed="3.441397"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${list.item1.name}</arg>
+<arg>${selected_text}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-10-31T01:59:16.907153" elapsed="0.000558"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; ${list.item1.name} = ${selected_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:59:16.907998" elapsed="0.000839"/>
+</kw>
+<kw name="Click element when ready" owner="common_sikuli">
+<kw name="Wait Until Screen Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:17.079793" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850757075.png'/&gt;</msg>
+<arg>${image}</arg>
+<arg>${time_out}</arg>
+<doc>Wait until screen contain
+ Wait until image shown in screen</doc>
+<status status="PASS" start="2025-10-31T01:59:16.909411" elapsed="0.170555"/>
+</kw>
+<kw name="Click" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:17.810936" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850757238.png'/&gt;
+[log] CLICK on L[602,468]@S(0) (569 msec)</msg>
+<msg time="2025-10-31T01:59:17.811287" level="INFO">${coordinate} = [535, 455, 135, 26]</msg>
+<var>${coordinate}</var>
+<arg>${image}</arg>
+<arg>${x}</arg>
+<arg>${y}</arg>
+<doc>Click</doc>
+<status status="PASS" start="2025-10-31T01:59:17.080369" elapsed="0.731123"/>
+</kw>
+<return>
+<value>${coordinate}</value>
+<status status="PASS" start="2025-10-31T01:59:17.811781" elapsed="0.000203"/>
+</return>
+<msg time="2025-10-31T01:59:17.812682" level="INFO">${spinner_coordinate} = [535, 455, 135, 26]</msg>
+<var>${spinner_coordinate}</var>
+<arg>${simple.spn_test}</arg>
+<status status="PASS" start="2025-10-31T01:59:16.909161" elapsed="0.903625"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:17.929109" level="INFO">[log]  TYPE "#UP."</msg>
+<arg>UP</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:59:17.814276" elapsed="0.115137"/>
+</kw>
+<var name="${number}">0</var>
+<status status="PASS" start="2025-10-31T01:59:17.814065" elapsed="0.115687"/>
+</iter>
+<iter>
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:18.045400" level="INFO">[log]  TYPE "#UP."</msg>
+<arg>UP</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:59:17.930581" elapsed="0.114983"/>
+</kw>
+<var name="${number}">1</var>
+<status status="PASS" start="2025-10-31T01:59:17.930273" elapsed="0.115436"/>
+</iter>
+<var>${number}</var>
+<value>0</value>
+<value>2</value>
+<status status="PASS" start="2025-10-31T01:59:17.813767" elapsed="0.232055"/>
+</for>
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:18.162356" level="INFO">[log]  TYPE "#TAB."</msg>
+<arg>TAB</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.047273" elapsed="0.115235"/>
+</kw>
+<kw name="Region index value adjustment" owner="common_sikuli">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2025-10-31T01:59:18.165303" level="INFO">${adjusted_region} = []</msg>
+<var>${adjusted_region}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.164757" elapsed="0.000634"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:18.168461" level="INFO">${new} = 588</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.166199" elapsed="0.002318"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.168775" elapsed="0.000308"/>
+</kw>
+<var name="${num}">0</var>
+<status status="PASS" start="2025-10-31T01:59:18.165948" elapsed="0.003236"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:18.171222" level="INFO">${new} = 461</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.169567" elapsed="0.001696"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.171437" elapsed="0.000181"/>
+</kw>
+<var name="${num}">1</var>
+<status status="PASS" start="2025-10-31T01:59:18.169383" elapsed="0.002299"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:18.173125" level="INFO">${new} = 30</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.171943" elapsed="0.001216"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.173287" elapsed="0.000271"/>
+</kw>
+<var name="${num}">2</var>
+<status status="PASS" start="2025-10-31T01:59:18.171820" elapsed="0.001795"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:59:18.174694" level="INFO">${new} = 15</msg>
+<var>${new}</var>
+<arg>${region[${num}]} + ${adjust_array[${num}]}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.173826" elapsed="0.000892"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${adjusted_region}</arg>
+<arg>${new}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.174823" elapsed="0.000123"/>
+</kw>
+<var name="${num}">3</var>
+<status status="PASS" start="2025-10-31T01:59:18.173721" elapsed="0.001272"/>
+</iter>
+<var>${num}</var>
+<value>0</value>
+<value>4</value>
+<status status="PASS" start="2025-10-31T01:59:18.165568" elapsed="0.009462"/>
+</for>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${adjusted_region}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:59:18.175127" elapsed="0.000464"/>
+</kw>
+<return>
+<value>${adjusted_region}</value>
+<status status="PASS" start="2025-10-31T01:59:18.175655" elapsed="0.000035"/>
+</return>
+<msg time="2025-10-31T01:59:18.175789" level="INFO">${spn_text_region} = [588, 461, 30, 15]</msg>
+<var>${spn_text_region}</var>
+<arg>${spinner_coordinate}</arg>
+<arg>${simple.spn_test_adj_region}</arg>
+<status status="PASS" start="2025-10-31T01:59:18.163996" elapsed="0.011812"/>
+</kw>
+<kw name="Read Text From Region" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:18.226051" level="INFO">reg variable: [588, 461, 30, 15]</msg>
+<msg time="2025-10-31T01:59:18.226276" level="INFO">${spn_text} = 2</msg>
+<var>${spn_text}</var>
+<arg>${spn_text_region}</arg>
+<doc>Read text from region</doc>
+<status status="PASS" start="2025-10-31T01:59:18.176441" elapsed="0.049875"/>
+</kw>
+<kw name="Highlight Region" owner="SikuliLibrary">
+<msg time="2025-10-31T01:59:21.580023" level="INFO">[log] highlight R[588,461 30x15]@S(0) for 3.0 secs</msg>
+<msg time="2025-10-31T01:59:21.580049" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850761575.png'/&gt;</msg>
+<arg>${spn_text_region}</arg>
+<arg>3</arg>
+<doc>Highlight region</doc>
+<status status="PASS" start="2025-10-31T01:59:18.227052" elapsed="3.353170"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>'${2}'</arg>
+<arg>'${spn_text}'</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-10-31T01:59:21.582437" elapsed="0.000407"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; '${2}' = '${spn_text}'</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:59:21.583398" elapsed="0.000759"/>
+</kw>
+<kw name="Debug" owner="DebugLibrary">
+<doc>Open a interactive shell, run any RobotFramework keywords.</doc>
+<status status="PASS" start="2025-10-31T01:59:21.584675" elapsed="3.627358"/>
+</kw>
+<kw name="Close Application" owner="FlaUILibrary" type="TEARDOWN">
+<arg>${pid}</arg>
+<doc>Closes the attached application.</doc>
+<status status="PASS" start="2025-10-31T01:59:25.212879" elapsed="0.012478"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:59:07.052550" elapsed="18.173348"/>
+</test>
+<status status="PASS" start="2025-10-31T01:59:03.371477" elapsed="21.856710"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Assignment 2">Assignment 2</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

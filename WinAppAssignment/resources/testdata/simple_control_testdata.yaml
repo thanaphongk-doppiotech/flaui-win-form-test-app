@@ -1,0 +1,25 @@
+user:
+  name: Thanaphong Khaownual
+
+list:
+  item1:
+    index: 1
+    name: Item 1
+  item2:
+    index: 2
+    name: Item 2
+
+property:
+  value:
+    action: value
+  is_selected:
+    action: is_selected
+
+tree:
+  lvl1a:
+    name: Lvl1 a
+    lvl2a:
+      name: Lvl2 a
+
+slider:
+  value: 92

@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.13.0 on win32)" generated="2025-10-31T01:58:15.597427" rpa="false" schemaversion="5">
+<suite id="s1" name="Assignment 1" source="C:\GG\robot\robot_desktop\Workshop\flaui-win-form-test-app\WinAppAssignment\testcases\Assignment_1.robot">
+<test id="s1-t1" name="Assignment_1" line="10">
+<kw name="Add Image Path" owner="SikuliLibrary" type="SETUP">
+<arg>C:\\GG\\robot\\robot_desktop\\Workshop\\flaui-win-form-test-app\\WinAppAssignment\\testcases/../resources/sikuli/images</arg>
+<doc>Add image path</doc>
+<status status="PASS" start="2025-10-31T01:58:20.579050" elapsed="0.011358"/>
+</kw>
+<kw name="Open windows application from path" owner="common">
+<kw name="Launch Application" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:20.641393" level="INFO">${pid} = 12172</msg>
+<var>${pid}</var>
+<arg>${path}</arg>
+<doc>Launches an application.</doc>
+<status status="PASS" start="2025-10-31T01:58:20.591752" elapsed="0.049687"/>
+</kw>
+<kw name="Wait For Application Handle By Pid" owner="FlaUILibrary">
+<arg>${pid}</arg>
+<doc>Wait for application handle until timeout is reached.</doc>
+<status status="PASS" start="2025-10-31T01:58:20.641604" elapsed="0.451288"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-10-31T01:58:21.094966" level="INFO">${pid} = 12172</msg>
+<arg>${pid}</arg>
+<arg>${pid}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-10-31T01:58:21.094254" elapsed="0.000990"/>
+</kw>
+<arg>${APP_PATH}</arg>
+<status status="PASS" start="2025-10-31T01:58:20.591347" elapsed="0.504147"/>
+</kw>
+<kw name="Input text to test textbox" owner="simple_control_page">
+<kw name="Input when element when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:21.099382" elapsed="0.422092"/>
+</kw>
+<kw name="Set Text To Textbox" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${input_text}</arg>
+<doc>Inputs value to a textbox module.</doc>
+<status status="PASS" start="2025-10-31T01:58:21.521670" elapsed="0.104157"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:21.098943" elapsed="0.527004"/>
+</kw>
+<arg>${simple.tb_test}</arg>
+<arg>${user.name}</arg>
+<status status="PASS" start="2025-10-31T01:58:21.097352" elapsed="0.528646"/>
+</kw>
+<kw name="Set checkbox state" owner="simple_control_page">
+<kw name="Toggle checkbox element when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:21.630072" elapsed="0.154779"/>
+</kw>
+<kw name="Set Checkbox State" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${enable}</arg>
+<doc>Set checkbox state to ${True} or ${False}</doc>
+<status status="PASS" start="2025-10-31T01:58:21.785035" elapsed="0.122702"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${enable}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:21.629413" elapsed="0.278519"/>
+</kw>
+<arg>${simple.cb_test}</arg>
+<arg>${TRUE}</arg>
+<status status="PASS" start="2025-10-31T01:58:21.629066" elapsed="0.278931"/>
+</kw>
+<kw name="Verify checkbox is checked" owner="simple_control_page">
+<kw name="Get checkbox state when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:21.909009" elapsed="0.114317"/>
+</kw>
+<kw name="Get Checkbox State" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:22.134856" level="INFO">${is_checked} = True</msg>
+<var>${is_checked}</var>
+<arg>${locator}</arg>
+<doc>Return actual checked state ${True} or ${False} from checkbox.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.023519" elapsed="0.111376"/>
+</kw>
+<return>
+<value>${is_checked}</value>
+<status status="PASS" start="2025-10-31T01:58:22.134977" elapsed="0.000064"/>
+</return>
+<msg time="2025-10-31T01:58:22.135164" level="INFO">${is_checked} = True</msg>
+<var>${is_checked}</var>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:21.908801" elapsed="0.226381"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${TRUE}</arg>
+<arg>${is_checked}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.135313" elapsed="0.000161"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; Checkbox is checked</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.135572" elapsed="0.000267"/>
+</kw>
+<arg>${simple.cb_test}</arg>
+<status status="PASS" start="2025-10-31T01:58:21.908480" elapsed="0.227450"/>
+</kw>
+<kw name="Select radio button" owner="simple_control_page">
+<kw name="Select radio button when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.136668" elapsed="0.131008"/>
+</kw>
+<kw name="Select Radiobutton" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<doc>Select given radiobutton by xpath.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.267859" elapsed="0.131507"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.136480" elapsed="0.263009"/>
+</kw>
+<arg>${simple.rb_button1}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.136235" elapsed="0.263299"/>
+</kw>
+<kw name="Verify radio button is selected" owner="simple_control_page">
+<kw name="Get radio button state when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.401039" elapsed="0.125832"/>
+</kw>
+<kw name="Get Radiobutton State" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:22.648009" level="INFO">${is_selected} = True</msg>
+<var>${is_selected}</var>
+<arg>${locator}</arg>
+<doc>Return actual state ${True} or ${False} from radiobutton.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.527058" elapsed="0.120992"/>
+</kw>
+<return>
+<value>${is_selected}</value>
+<status status="PASS" start="2025-10-31T01:58:22.648128" elapsed="0.000054"/>
+</return>
+<msg time="2025-10-31T01:58:22.648298" level="INFO">${is_selected} = True</msg>
+<var>${is_selected}</var>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.400824" elapsed="0.247492"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${TRUE}</arg>
+<arg>${is_selected}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.648441" elapsed="0.000162"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; Radio button was selected</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.648688" elapsed="0.000322"/>
+</kw>
+<arg>${simple.rb_button1}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.400459" elapsed="0.248632"/>
+</kw>
+<kw name="Set slider value" owner="simple_control_page">
+<kw name="Get slider value property" owner="simple_control_page">
+<kw name="Get element property by action when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.650716" elapsed="0.141839"/>
+</kw>
+<kw name="Get Property From Element" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:22.914252" level="INFO">${property} = 50</msg>
+<var>${property}</var>
+<arg>${locator}</arg>
+<arg>${action}</arg>
+<doc>Returns a supported property value from a given element if supported.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.792982" elapsed="0.121309"/>
+</kw>
+<return>
+<value>${property}</value>
+<status status="PASS" start="2025-10-31T01:58:22.914369" elapsed="0.000045"/>
+</return>
+<msg time="2025-10-31T01:58:22.914524" level="INFO">${value} = 50</msg>
+<var>${value}</var>
+<arg>${locator}</arg>
+<arg>${property.value.action}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.650235" elapsed="0.264306"/>
+</kw>
+<return>
+<value>${value}</value>
+<status status="PASS" start="2025-10-31T01:58:22.914587" elapsed="0.000022"/>
+</return>
+<msg time="2025-10-31T01:58:22.914683" level="INFO">${current_value} = 50</msg>
+<var>${current_value}</var>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.650033" elapsed="0.264666"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:58:22.915012" level="INFO">${value} = 90</msg>
+<var>${value}</var>
+<arg>round(${value} / 10) * 10</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.914815" elapsed="0.000219"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:58:22.915289" level="INFO">${times} = 4.0</msg>
+<var>${times}</var>
+<arg>(${value} - ${current_value}) / 10</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.915140" elapsed="0.000168"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:58:22.915677" level="INFO">${is_negative} = False</msg>
+<var>${is_negative}</var>
+<arg>${times} &lt; 0</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.915535" elapsed="0.000162"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-10-31T01:58:22.916035" level="INFO">${abs_times} = 4.0</msg>
+<var>${abs_times}</var>
+<arg>abs(${times})</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.915788" elapsed="0.000279"/>
+</kw>
+<kw name="Click to focus at slider" owner="simple_control_page">
+<kw name="Click element when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.916684" elapsed="0.108236"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-10-31T01:58:23.025120" elapsed="0.240814"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.916491" elapsed="0.349633"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:22.916225" elapsed="0.349989"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-31T01:58:24.267452" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-31T01:58:23.266442" elapsed="1.001269"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<if>
+<branch type="IF" condition="${is_negative}">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<arg>LEFT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="NOT RUN" start="2025-10-31T01:58:24.269489" elapsed="0.000075"/>
+</kw>
+<status status="NOT RUN" start="2025-10-31T01:58:24.269028" elapsed="0.000646"/>
+</branch>
+<branch type="ELSE">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:24.491515" level="INFO">[log]  TYPE "#RIGHT."</msg>
+<arg>RIGHT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:58:24.270540" elapsed="0.221104"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:24.269799" elapsed="0.221975"/>
+</branch>
+<status status="PASS" start="2025-10-31T01:58:24.268949" elapsed="0.223011"/>
+</if>
+<var name="${number}">0.0</var>
+<status status="PASS" start="2025-10-31T01:58:24.268778" elapsed="0.223258"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${is_negative}">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<arg>LEFT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="NOT RUN" start="2025-10-31T01:58:24.493120" elapsed="0.000055"/>
+</kw>
+<status status="NOT RUN" start="2025-10-31T01:58:24.492785" elapsed="0.000469"/>
+</branch>
+<branch type="ELSE">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:24.607921" level="INFO">[log]  TYPE "#RIGHT."</msg>
+<arg>RIGHT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:58:24.493476" elapsed="0.114593"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:24.493317" elapsed="0.114901"/>
+</branch>
+<status status="PASS" start="2025-10-31T01:58:24.492743" elapsed="0.115569"/>
+</if>
+<var name="${number}">1.0</var>
+<status status="PASS" start="2025-10-31T01:58:24.492477" elapsed="0.115887"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${is_negative}">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<arg>LEFT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="NOT RUN" start="2025-10-31T01:58:24.609218" elapsed="0.000068"/>
+</kw>
+<status status="NOT RUN" start="2025-10-31T01:58:24.608851" elapsed="0.000530"/>
+</branch>
+<branch type="ELSE">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:24.721137" level="INFO">[log]  TYPE "#RIGHT."</msg>
+<arg>RIGHT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:58:24.609669" elapsed="0.111599"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:24.609456" elapsed="0.111944"/>
+</branch>
+<status status="PASS" start="2025-10-31T01:58:24.608813" elapsed="0.112666"/>
+</if>
+<var name="${number}">2.0</var>
+<status status="PASS" start="2025-10-31T01:58:24.608717" elapsed="0.112915"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${is_negative}">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<arg>LEFT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="NOT RUN" start="2025-10-31T01:58:24.722639" elapsed="0.000064"/>
+</kw>
+<status status="NOT RUN" start="2025-10-31T01:58:24.722275" elapsed="0.000523"/>
+</branch>
+<branch type="ELSE">
+<kw name="Press Special Key" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:24.833511" level="INFO">[log]  TYPE "#RIGHT."</msg>
+<arg>RIGHT</arg>
+<doc>Press special key
+ Presses a special keyboard key.</doc>
+<status status="PASS" start="2025-10-31T01:58:24.723052" elapsed="0.110607"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:24.722868" elapsed="0.110931"/>
+</branch>
+<status status="PASS" start="2025-10-31T01:58:24.722240" elapsed="0.111644"/>
+</if>
+<var name="${number}">3.0</var>
+<status status="PASS" start="2025-10-31T01:58:24.722019" elapsed="0.111906"/>
+</iter>
+<var>${number}</var>
+<value>0</value>
+<value>${abs_times}</value>
+<status status="PASS" start="2025-10-31T01:58:24.267998" elapsed="0.566023"/>
+</for>
+<arg>${simple.slider}</arg>
+<arg>${slider.value}</arg>
+<doc>Set slider value by get value first, then calc how many differrent with value need.</doc>
+<status status="PASS" start="2025-10-31T01:58:22.649431" elapsed="2.184856"/>
+</kw>
+<kw name="Click element when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:24.836277" elapsed="0.073924"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-10-31T01:58:24.910393" elapsed="0.176236"/>
+</kw>
+<arg>${simple.cbb_top_right}</arg>
+<status status="PASS" start="2025-10-31T01:58:24.835644" elapsed="0.251288"/>
+</kw>
+<kw name="Select dropdown item by name" owner="simple_control_page">
+<kw name="Select combobox by name when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.091331" elapsed="0.180891"/>
+</kw>
+<kw name="Select Combobox Item By Name" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${name}</arg>
+<doc>Selects item from combobox with given name.
+Combobox will be automatic collapsed after selection is done.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.272436" elapsed="0.256572"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${name}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:25.090779" elapsed="0.438521"/>
+</kw>
+<arg>${simple.cbb_top_right}</arg>
+<arg>${list.item1.name}</arg>
+<status status="PASS" start="2025-10-31T01:58:25.089085" elapsed="0.440356"/>
+</kw>
+<kw name="Verify dropdown was selected item" owner="simple_control_page">
+<kw name="Get combobox selected text when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.533779" elapsed="0.075042"/>
+</kw>
+<kw name="Get All Selected Texts From Combobox" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:25.693157" level="INFO">${data} = ['Item 1']</msg>
+<var>${data}</var>
+<arg>${locator}</arg>
+<doc>Get all selected items from combobox as list.
+If nothing is selected empty list will be returned.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.609016" elapsed="0.084178"/>
+</kw>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2025-10-31T01:58:25.693266" elapsed="0.000041"/>
+</return>
+<msg time="2025-10-31T01:58:25.693404" level="INFO">${data} = ['Item 1']</msg>
+<var>${data}</var>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:25.533477" elapsed="0.159942"/>
+</kw>
+<kw name="List Should Contain Value" owner="Collections">
+<msg time="2025-10-31T01:58:25.693657" level="INFO">False</msg>
+<arg>${data}</arg>
+<arg>${item}</arg>
+<doc>Fails if the ``value`` is not found from ``list``.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.693531" elapsed="0.000151"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; Dropdown was selected item</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.693759" elapsed="0.000224"/>
+</kw>
+<arg>${simple.cbb_top_right}</arg>
+<arg>${list.item1.name}</arg>
+<status status="PASS" start="2025-10-31T01:58:25.531816" elapsed="0.162289"/>
+</kw>
+<kw name="Click to focus at slider" owner="simple_control_page">
+<kw name="Click element when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.694791" elapsed="0.127858"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-10-31T01:58:25.822893" elapsed="0.229612"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:25.694607" elapsed="0.358188"/>
+</kw>
+<arg>${simple.slider}</arg>
+<status status="PASS" start="2025-10-31T01:58:25.694358" elapsed="0.358569"/>
+</kw>
+<kw name="Open calendar" owner="simple_control_page">
+<kw name="Click element when ready" owner="common_sikuli">
+<kw name="Wait Until Screen Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:26.386619" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850706377.png'/&gt;</msg>
+<arg>${image}</arg>
+<arg>${time_out}</arg>
+<doc>Wait until screen contain
+ Wait until image shown in screen</doc>
+<status status="PASS" start="2025-10-31T01:58:26.055416" elapsed="0.331285"/>
+</kw>
+<kw name="Click" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:27.171721" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850706594.png'/&gt;
+[log] CLICK on L[421,525]@S(0) (571 msec)</msg>
+<msg time="2025-10-31T01:58:27.171827" level="INFO">${coordinate} = [397, 506, 39, 38]</msg>
+<var>${coordinate}</var>
+<arg>${image}</arg>
+<arg>${x}</arg>
+<arg>${y}</arg>
+<doc>Click</doc>
+<status status="PASS" start="2025-10-31T01:58:26.386894" elapsed="0.784952"/>
+</kw>
+<return>
+<value>${coordinate}</value>
+<status status="PASS" start="2025-10-31T01:58:27.172122" elapsed="0.000094"/>
+</return>
+<arg>${simple.dtp_dt_picker1}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:26.054766" elapsed="1.117577"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:26.054027" elapsed="1.118376"/>
+</kw>
+<kw name="Verify calendar was open" owner="simple_control_page">
+<kw name="Verify element is existing" owner="common_sikuli">
+<kw name="Wait Until Screen Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:27.451927" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850707440.png'/&gt;</msg>
+<arg>${image}</arg>
+<arg>${time_out}</arg>
+<doc>Wait until screen contain
+ Wait until image shown in screen</doc>
+<status status="PASS" start="2025-10-31T01:58:27.173509" elapsed="0.278573"/>
+</kw>
+<kw name="Screen Should Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:27.704724" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850707694.png'/&gt;</msg>
+<arg>${image}</arg>
+<doc>Screen should contain</doc>
+<status status="PASS" start="2025-10-31T01:58:27.452465" elapsed="0.252358"/>
+</kw>
+<arg>${simple.dtp_dt_panel}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:27.173230" elapsed="0.531684"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; Calendar openned</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:58:27.705145" elapsed="0.000352"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:27.172956" elapsed="0.532699"/>
+</kw>
+<kw name="Open calendar" owner="simple_control_page">
+<kw name="Click element when ready" owner="common_sikuli">
+<kw name="Wait Until Screen Contain" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:27.960807" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850707957.png'/&gt;</msg>
+<arg>${image}</arg>
+<arg>${time_out}</arg>
+<doc>Wait until screen contain
+ Wait until image shown in screen</doc>
+<status status="PASS" start="2025-10-31T01:58:27.707279" elapsed="0.253608"/>
+</kw>
+<kw name="Click" owner="SikuliLibrary">
+<msg time="2025-10-31T01:58:28.257479" level="INFO" html="true">&lt;img src='sikuli_captured/sikuliximage-1761850708195.png'/&gt;
+[log] CLICK on L[421,525]@S(0) (60 msec)</msg>
+<msg time="2025-10-31T01:58:28.257610" level="INFO">${coordinate} = [397, 506, 39, 38]</msg>
+<var>${coordinate}</var>
+<arg>${image}</arg>
+<arg>${x}</arg>
+<arg>${y}</arg>
+<doc>Click</doc>
+<status status="PASS" start="2025-10-31T01:58:27.961162" elapsed="0.296472"/>
+</kw>
+<return>
+<value>${coordinate}</value>
+<status status="PASS" start="2025-10-31T01:58:28.257799" elapsed="0.000061"/>
+</return>
+<arg>${simple.dtp_dt_picker1}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:27.706557" elapsed="0.551435"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:27.706092" elapsed="0.551967"/>
+</kw>
+<kw name="Switch tab to Complex Controls" owner="complex_control_page">
+<kw name="Click element when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:28.259136" elapsed="0.272217"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-10-31T01:58:28.531680" elapsed="0.395933"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:28.258878" elapsed="0.669281"/>
+</kw>
+<arg>${complex.tab_complex}</arg>
+<status status="PASS" start="2025-10-31T01:58:28.258525" elapsed="0.669762"/>
+</kw>
+<kw name="Verify Complex Controls was opened" owner="complex_control_page">
+<kw name="Get element property by action when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:28.930121" elapsed="0.428448"/>
+</kw>
+<kw name="Get Property From Element" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:29.681076" level="INFO">${property} = True</msg>
+<var>${property}</var>
+<arg>${locator}</arg>
+<arg>${action}</arg>
+<doc>Returns a supported property value from a given element if supported.</doc>
+<status status="PASS" start="2025-10-31T01:58:29.358807" elapsed="0.322326"/>
+</kw>
+<return>
+<value>${property}</value>
+<status status="PASS" start="2025-10-31T01:58:29.681240" elapsed="0.000054"/>
+</return>
+<msg time="2025-10-31T01:58:29.681430" level="INFO">${is_selected} = True</msg>
+<var>${is_selected}</var>
+<arg>${locator}</arg>
+<arg>${property.is_selected.action}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:28.929398" elapsed="0.752055"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${TRUE}</arg>
+<arg>${is_selected}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-10-31T01:58:29.681605" elapsed="0.000185"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; Complexs Controls tab is opened</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:58:29.681905" elapsed="0.000399"/>
+</kw>
+<arg>${complex.tab_complex}</arg>
+<status status="PASS" start="2025-10-31T01:58:28.928989" elapsed="0.753427"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-10-31T01:58:29.683458" level="INFO">${item} = N:Lvl1 a</msg>
+<var>${item}</var>
+<arg>N:${tree.lvl1a.name}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-10-31T01:58:29.682829" elapsed="0.000658"/>
+</kw>
+<kw name="Expand tree item" owner="complex_control_page">
+<kw name="Expand tree item when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:29.684395" elapsed="0.210438"/>
+</kw>
+<kw name="Expand Treeitem" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${item}</arg>
+<doc>Expands item from tree by hybrid pointers, series of indexes and names.</doc>
+<status status="PASS" start="2025-10-31T01:58:29.895063" elapsed="0.228493"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${item}</arg>
+<status status="PASS" start="2025-10-31T01:58:29.684142" elapsed="0.439553"/>
+</kw>
+<arg>${complex.tv_treeview1}</arg>
+<arg>${item}</arg>
+<status status="PASS" start="2025-10-31T01:58:29.683819" elapsed="0.439940"/>
+</kw>
+<kw name="Verify tree item by name is existing" owner="complex_control_page">
+<kw name="Verify tree item is visible when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.125610" elapsed="0.246528"/>
+</kw>
+<kw name="Treeitem Should Be Visible" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${name}</arg>
+<doc>Iterates every visible tree item. And fails if a node does not contain by given name.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.372369" elapsed="0.217499"/>
+</kw>
+<arg>${locator}</arg>
+<arg>${name}</arg>
+<status status="PASS" start="2025-10-31T01:58:30.125324" elapsed="0.464678"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; tree item: ${name} is visible</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.590393" elapsed="0.000404"/>
+</kw>
+<arg>${complex.tv_treeview1}</arg>
+<arg>${tree.lvl1a.lvl2a.name}</arg>
+<status status="PASS" start="2025-10-31T01:58:30.124437" elapsed="0.466484"/>
+</kw>
+<kw name="Click grid row by index" owner="complex_control_page">
+<kw name="Replace String" owner="String">
+<msg time="2025-10-31T01:58:30.591959" level="INFO">${locator} = //Header[@Name="Row 0"]</msg>
+<var>${locator}</var>
+<arg>${locator}</arg>
+<arg>${REPLACE_TEXT}</arg>
+<arg>${index}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.591774" elapsed="0.000211"/>
+</kw>
+<kw name="Click element when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.592401" elapsed="0.111693"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.704332" elapsed="0.259953"/>
+</kw>
+<arg>${locator}</arg>
+<status status="PASS" start="2025-10-31T01:58:30.592135" elapsed="0.372325"/>
+</kw>
+<arg>${complex.dgv_row_index}</arg>
+<arg>0</arg>
+<status status="PASS" start="2025-10-31T01:58:30.591426" elapsed="0.373115"/>
+</kw>
+<kw name="Print table row data by index" owner="complex_control_page">
+<kw name="Replace String" owner="String">
+<msg time="2025-10-31T01:58:30.966218" level="INFO">${name_loc} = //Edit[@Name="Name Row 0, Not sorted."]</msg>
+<var>${name_loc}</var>
+<arg>${complex.dgv_col_name_value}</arg>
+<arg>${REPLACE_TEXT}</arg>
+<arg>${index}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.965954" elapsed="0.000302"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2025-10-31T01:58:30.966611" level="INFO">${number_loc} = //Edit[@Name="Number Row 0, Not sorted."]</msg>
+<var>${number_loc}</var>
+<arg>${complex.dgv_col_number_value}</arg>
+<arg>${REPLACE_TEXT}</arg>
+<arg>${index}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.966407" elapsed="0.000232"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2025-10-31T01:58:30.966984" level="INFO">${is_checked_loc} = //CheckBox[@Name="IsChecked Row 0"]</msg>
+<var>${is_checked_loc}</var>
+<arg>${complex.dgv_col_is_checked_value}</arg>
+<arg>${REPLACE_TEXT}</arg>
+<arg>${index}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.966775" elapsed="0.000267"/>
+</kw>
+<kw name="Get element property by action when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:30.968252" elapsed="0.087075"/>
+</kw>
+<kw name="Get Property From Element" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:31.151065" level="INFO">${property} = John</msg>
+<var>${property}</var>
+<arg>${locator}</arg>
+<arg>${action}</arg>
+<doc>Returns a supported property value from a given element if supported.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.055562" elapsed="0.095557"/>
+</kw>
+<return>
+<value>${property}</value>
+<status status="PASS" start="2025-10-31T01:58:31.151225" elapsed="0.000064"/>
+</return>
+<msg time="2025-10-31T01:58:31.151442" level="INFO">${name} = John</msg>
+<var>${name}</var>
+<arg>${name_loc}</arg>
+<arg>${property.value.action}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:30.967406" elapsed="0.184063"/>
+</kw>
+<kw name="Get element property by action when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.152641" elapsed="0.083271"/>
+</kw>
+<kw name="Get Property From Element" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:31.318251" level="INFO">${property} = 12</msg>
+<var>${property}</var>
+<arg>${locator}</arg>
+<arg>${action}</arg>
+<doc>Returns a supported property value from a given element if supported.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.236159" elapsed="0.082146"/>
+</kw>
+<return>
+<value>${property}</value>
+<status status="PASS" start="2025-10-31T01:58:31.318405" elapsed="0.000056"/>
+</return>
+<msg time="2025-10-31T01:58:31.318607" level="INFO">${number} = 12</msg>
+<var>${number}</var>
+<arg>${number_loc}</arg>
+<arg>${property.value.action}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:31.151695" elapsed="0.166940"/>
+</kw>
+<kw name="Get element property by action when ready" owner="common">
+<kw name="Wait Until Element Exist" owner="FlaUILibrary">
+<arg>${locator}</arg>
+<arg>${time_out}</arg>
+<doc>Waits until element exist or timeout was reached. If timeout was reached an FlaUIError occurred.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.319708" elapsed="0.098955"/>
+</kw>
+<kw name="Get Property From Element" owner="FlaUILibrary">
+<msg time="2025-10-31T01:58:31.502945" level="INFO">${property} = False</msg>
+<var>${property}</var>
+<arg>${locator}</arg>
+<arg>${action}</arg>
+<doc>Returns a supported property value from a given element if supported.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.418900" elapsed="0.084097"/>
+</kw>
+<return>
+<value>${property}</value>
+<status status="PASS" start="2025-10-31T01:58:31.503098" elapsed="0.000058"/>
+</return>
+<msg time="2025-10-31T01:58:31.503314" level="INFO">${is_checked_loc} = False</msg>
+<var>${is_checked_loc}</var>
+<arg>${is_checked_loc}</arg>
+<arg>${property.value.action}</arg>
+<arg>${time_out}</arg>
+<status status="PASS" start="2025-10-31T01:58:31.318854" elapsed="0.184486"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-10-31T01:58:31.503761" level="INFO">@{row_data} = [ John | 12 | False ]</msg>
+<var>@{row_data}</var>
+<arg>${name}</arg>
+<arg>${number}</arg>
+<arg>${is_checked_loc}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.503513" elapsed="0.000282"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n&gt;&gt; ${row_data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.503945" elapsed="0.000410"/>
+</kw>
+<arg>0</arg>
+<status status="PASS" start="2025-10-31T01:58:30.965476" elapsed="0.539088"/>
+</kw>
+<kw name="Debug" owner="DebugLibrary">
+<doc>Open a interactive shell, run any RobotFramework keywords.</doc>
+<status status="PASS" start="2025-10-31T01:58:31.505131" elapsed="12.673798"/>
+</kw>
+<kw name="Close Application" owner="FlaUILibrary" type="TEARDOWN">
+<arg>${pid}</arg>
+<doc>Closes the attached application.</doc>
+<status status="PASS" start="2025-10-31T01:58:44.179464" elapsed="0.017378"/>
+</kw>
+<status status="PASS" start="2025-10-31T01:58:20.578432" elapsed="23.619069"/>
+</test>
+<status status="PASS" start="2025-10-31T01:58:15.598683" elapsed="28.600161"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Assignment 1">Assignment 1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

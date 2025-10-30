@@ -1,0 +1,10 @@
+C:\Users\doppio\Desktop\WinFormsApplication\bin\WinFormsApplication.exe.config
+C:\Users\doppio\Desktop\WinFormsApplication\bin\WinFormsApplication.exe
+C:\Users\doppio\Desktop\WinFormsApplication\bin\WinFormsApplication.pdb
+C:\Users\doppio\Desktop\WinFormsApplication\obj\Debug\WinFormsApplication.csproj.AssemblyReference.cache
+C:\Users\doppio\Desktop\WinFormsApplication\obj\Debug\WinFormsApplication.Form1.resources
+C:\Users\doppio\Desktop\WinFormsApplication\obj\Debug\WinFormsApplication.Properties.Resources.resources
+C:\Users\doppio\Desktop\WinFormsApplication\obj\Debug\WinFormsApplication.csproj.GenerateResource.cache
+C:\Users\doppio\Desktop\WinFormsApplication\obj\Debug\WinFormsApplication.csproj.CoreCompileInputs.cache
+C:\Users\doppio\Desktop\WinFormsApplication\obj\Debug\WinFormsApplication.exe
+C:\Users\doppio\Desktop\WinFormsApplication\obj\Debug\WinFormsApplication.pdb
